@@ -8,6 +8,18 @@ title: Publications
 
 ### Peer-reviewed journal and conference papers
 
+- **Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models.**
+
+  **Shifeng Xie**, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Bin Yang, Jianfeng Zhang, Lujia Pan, Keli Zhang, and Malik Tiomoko. ICLR 2027. [Earlier technical report](https://arxiv.org/abs/2609.13956)
+
+- **TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models.**
+
+  Hongkai Li and **Shifeng Xie** (equal contribution), Lefei Shen, Zhuo Li, Mouxiang Chen, Xiaobin Zhang, Han Fu, Jianling Sun, Xiaoxue Ren, and Chenghao Liu. ICLR 2027. [Preprint](https://arxiv.org/abs/2605.26161)
+
+- <span id="instance-adaptive-prompts"></span>**Instance-Adaptive Prompts as Context for Time-Series Foundation Models.**
+
+  Zehao Xiao, **Shifeng Xie**, Lei Zan, Jianfeng Zhang, Lujia Pan, Ievgen Redko, Malik Tiomoko, and Keli Zhang. ICLR 2027.
+
 - **CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data.**
 
   **Shifeng Xie**, Vasilii Feofanov, Jianfeng Zhang, Themis Palpanas, and Ievgen Redko. ICLR 2026. [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/702b67152ec4435795f681865b67999c-Abstract-Conference.html)
@@ -34,17 +46,9 @@ title: Publications
 
 ### First-author preprints and workshop papers
 
-- **Tabby: An Open Pretraining Recipe for Time Series Foundation Models.**
-
-  **Shifeng Xie** et al. Technical report, arXiv 2026. [Preprint](https://arxiv.org/abs/2609.13956)
-
 - **Post-Training in Time Series Foundation Models: A Unifying Framework.**
 
   **Shifeng Xie** et al. Preprint, arXiv 2026. [Preprint](https://arxiv.org/abs/2607.20002)
-
-- **TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models.**
-
-  Hongkai Li and **Shifeng Xie** (equal contribution) et al. Preprint, arXiv 2026. [Preprint](https://arxiv.org/abs/2605.26161)
 
 - **Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference.**
 

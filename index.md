@@ -4,15 +4,13 @@ layout: page
 
 ## About Me
 
-I am **Shifeng Xie**, a PhD student at Université Paris Cité working with [Themis Palpanas](https://helios2.mi.parisdescartes.fr/~themisp/). My research focuses on time series foundation models for classification, forecasting, and decision-making. I previously studied at [Télécom Paris](https://www.telecom-paris.fr/) and the [Institut Polytechnique de Paris](https://www.ip-paris.fr/en).
+I am **Shifeng Xie**, a PhD student at Université Paris Cité. My PhD is jointly supervised by Professor [Themis Palpanas](https://helios2.mi.parisdescartes.fr/~themisp/) and Professor [Bin Yang](https://faculty.ecnu.edu.cn/_s37/yb2/main.psp) of East China Normal University. My research focuses on time series foundation models for classification, forecasting, and decision-making. I previously studied at [Télécom Paris](https://www.telecom-paris.fr/) and the [Institut Polytechnique de Paris](https://www.ip-paris.fr/en).
 
 I welcome PhD internship opportunities in 2027. 
 
 Contact me at **<shifeng.xie@telecom-paris.fr>** or **<xie666@dotmail.com>**.
 
 My backup email is **<xidianxieshifeng@gmail.com>**. **In 2027, I will switch to Gmail as my primary email.**
-
-[Google Scholar](https://scholar.google.com/citations?user=UNJ9TqQAAAAJ) · [LinkedIn](https://www.linkedin.com/in/shifeng-xie-953757209/)
 
 I am currently building [TSC-FM](https://tsc-fm.dmirlab.com/), a benchmark for time series classification foundation models.
 

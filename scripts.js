@@ -385,14 +385,3 @@ document.querySelectorAll('.pub-thumbnail').forEach(button => {
   };
 });
 viewer.onclick = () => viewer.close();
-document.querySelectorAll('[data-cite]').forEach(button => {
-  button.onclick = async () => {
-    const citation = button.parentNode.querySelector('template').content.textContent;
-    try {
-      await navigator.clipboard.writeText(citation);
-      showToast(getCurrentLanguage() === 'zh' ? '已复制 BibTeX' : 'BibTeX copied');
-    } catch {
-      window.prompt('BibTeX', citation);
-    }
-  };
-});

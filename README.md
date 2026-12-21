@@ -1,6 +1,6 @@
 # Shifeng Xie
 
-[Academic homepage](https://shifengxie.github.io/) hosted on GitHub Pages. Edit the bilingual sections, publication entries and BibTeX in index.html. Shared labels and navigation are in scripts.js. The legacy publications and awards URLs redirect to homepage sections.
+[Academic homepage](https://shifengxie.github.io/) hosted on GitHub Pages. Edit the bilingual sections and publication entries in index.html. Shared labels and navigation are in scripts.js. The legacy publications and awards URLs redirect to homepage sections.
 
 Adapted from [Hanyin Cheng](https://github.com/chy181/chy181.github.io) and [Yuhui Zhang](https://cs.stanford.edu/~yuhuiz/) under the MIT license in LICENSE-template.txt.
 

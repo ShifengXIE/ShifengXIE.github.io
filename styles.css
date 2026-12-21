@@ -518,8 +518,7 @@ p {
   font-size: 0.85rem;
 }
 
-.pub-links a,
-.pub-links button {
+.pub-links a {
   padding: 0.2rem 0.5rem;
   border: 0;
   border-radius: 999px;
@@ -530,9 +529,7 @@ p {
   cursor: pointer;
 }
 
-.pub-links a:hover,
-.pub-links button:hover,
-.pub-links button.is-copied {
+.pub-links a:hover {
   color: #fff;
   background: var(--accent-color);
 }
@@ -760,11 +757,11 @@ dialog img { display:block; max-width:90vw; max-height:86vh; }
 :lang(zh-CN) body { line-height:1.85; }
 @media(max-width:768px){.vertical-nav .nav-label{font-size:.54rem} body{padding-bottom:6rem}}
 
-[data-theme="dark"] .pub-links :is(a, button) {
+[data-theme="dark"] .pub-links a {
   color: #e0edff;
   background: #25446e;
 }
-[data-theme="dark"] .pub-links :is(a, button):is(:hover, :focus-visible) {
+[data-theme="dark"] .pub-links a:is(:hover, :focus-visible) {
   color: #10233d;
   background: #c6ddff;
 }

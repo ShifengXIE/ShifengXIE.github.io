@@ -10,11 +10,11 @@ title: Publications
 
 - **Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models.**
 
-  **Shifeng Xie**, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Bin Yang, Jianfeng Zhang, Lujia Pan, Keli Zhang, and Malik Tiomoko. ICLR 2027. [Earlier technical report](https://arxiv.org/abs/2609.13956)
+  **Shifeng Xie**, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Bin Yang, Jianfeng Zhang, Lujia Pan, Keli Zhang, and Malik Tiomoko. ICLR 2027 (first author). [Earlier technical report](https://arxiv.org/abs/2609.13956)
 
 - **TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models.**
 
-  Hongkai Li and **Shifeng Xie** (equal contribution), Lefei Shen, Zhuo Li, Mouxiang Chen, Xiaobin Zhang, Han Fu, Jianling Sun, Xiaoxue Ren, and Chenghao Liu. ICLR 2027. [Preprint](https://arxiv.org/abs/2605.26161)
+  Hongkai Li and **Shifeng Xie** (equal contribution), Lefei Shen, Zhuo Li, Mouxiang Chen, Xiaobin Zhang, Han Fu, Jianling Sun, Xiaoxue Ren, and Chenghao Liu. ICLR 2027 (co-first author). [Preprint](https://arxiv.org/abs/2605.26161)
 
 - <span id="instance-adaptive-prompts"></span>**Instance-Adaptive Prompts as Context for Time-Series Foundation Models.**
 

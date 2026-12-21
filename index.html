@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shifeng Xie's academic homepage">
+    <meta name="keywords" content="Shifeng Xie, Université Paris Cité, Time Series Analysis, Time Series Forecasting">
+    <meta name="author" content="Shifeng Xie">
+    <meta property="og:title" content="Shifeng Xie - Academic Homepage">
+    <meta property="og:description" content="Research in time series analysis and time series forecasting.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shifengxie.github.io/">
+    <meta name="twitter:card" content="summary">
+    <title>Shifeng Xie</title>
+    <link rel="icon" type="image/png" href="images/profile-photo.png">
+    <link rel="apple-touch-icon" href="images/profile-photo.png">
+    <script>
+        (() => {
+            const themeMode = localStorage.getItem('themePreference') || 'system';
+            const resolvedTheme = themeMode === 'system'
+                ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+                : themeMode;
+            document.documentElement.dataset.theme = resolvedTheme;
+        })();
+    </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=20261221">
+</head>
+<body id="top">
+    <nav class="vertical-nav" aria-label="Section navigation">
+        <ul>
+            <li><a href="#top" data-section="about" data-target="top"><i class="fas fa-user side-icon"></i><span class="nav-label">About</span></a></li>
+            <li><a href="#news" data-section="news"><i class="fas fa-newspaper side-icon"></i><span class="nav-label">News</span></a></li>
+            <li><a href="#publications" data-section="publications"><i class="fas fa-book-open side-icon"></i><span class="nav-label">Publications</span></a></li>
+            <li><a href="#experience" data-section="experience"><i class="fas fa-briefcase side-icon"></i><span class="nav-label">Experience</span></a></li>
+            <li><a href="#awards" data-section="awards"><i class="fas fa-award side-icon"></i><span class="nav-label">Awards</span></a></li>
+            <li><button type="button" class="side-control" data-language-toggle><i class="fas fa-language side-icon"></i><span class="nav-label">English/中文</span></button></li>
+            <li><button type="button" class="side-control" data-theme-toggle><i class="fas fa-adjust side-icon"></i><span class="nav-label">light/dark/system</span></button></li>
+        </ul>
+    </nav>
+
+    <nav class="external-nav" aria-label="External profiles">
+        <ul>
+            <li><a href="https://scholar.google.com/citations?user=UNJ9TqQAAAAJ"><i class="fas fa-graduation-cap"></i><span data-i18n="scholarLabel">Google Scholar</span></a></li>
+            <li><a href="https://www.linkedin.com/in/shifeng-xie-953757209/"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a></li>
+            <li><button type="button" class="copy-email-button" onclick="copyEmailToClipboard('shifeng.xie@telecom-paris.fr')"><i class="fas fa-envelope"></i><span data-i18n="emailLabel">Email</span></button></li>
+            <li><a href="https://github.com/ShifengXIE"><i class="fab fa-github"></i><span data-i18n="githubLabel">GitHub</span></a></li>
+
+
+        </ul>
+    </nav>
+
+    <header>
+        <div class="header-content">
+            <h1 data-i18n="profileName">Shifeng Xie</h1>
+            <p data-i18n="profileRole">PhD Student • Université Paris Cité</p>
+            <div class="social-links-header">
+                <a href="https://scholar.google.com/citations?user=UNJ9TqQAAAAJ"><i class="fas fa-graduation-cap"></i><span data-i18n="scholarLabel">Google Scholar</span></a>
+                <a href="https://www.linkedin.com/in/shifeng-xie-953757209/"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+
+                <a href="https://github.com/ShifengXIE"><i class="fab fa-github"></i><span data-i18n="githubLabel">GitHub</span></a>
+
+                <button type="button" class="inline-copy-email" onclick="copyEmailToClipboard('shifeng.xie@telecom-paris.fr')"><i class="fas fa-envelope"></i>shifeng.xie@telecom-paris.fr</button>
+            </div>
+        </div>
+        <div class="header-image">
+            <img src="images/profile-photo.png" alt="Profile Photo">
+        </div>
+    </header>
+
+<main>
+<section id="about">
+<div class="en">
+<p>I am a PhD student at Université Paris Cité, jointly supervised by Professor <a href="https://helios2.mi.parisdescartes.fr/~themisp/">Themis Palpanas</a> and Professor <a href="https://faculty.ecnu.edu.cn/_s37/yb2/main.psp">Bin Yang</a> of East China Normal University. I previously studied at <a href="https://www.telecom-paris.fr/">Télécom Paris</a> and <a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a>.</p>
+<p>I study how time series foundation models can classify signals, forecast future values and support decisions. I am building <a href="https://tsc-fm.dmirlab.com/">TSC-FM</a>, a benchmark for time series classification foundation models.</p>
+<p>I will join NVIDIA’s Kumo team in February 2027. I am available for another internship starting in <strong>September 2027</strong>, ideally in quantitative finance or at a frontier AI research lab.</p>
+<p>You can also reach me at <a href="mailto:xie666@dotmail.com">xie666@dotmail.com</a>. My backup address, <a href="mailto:xidianxieshifeng@gmail.com">xidianxieshifeng@gmail.com</a>, <strong>will become my primary email in 2027</strong>.</p>
+</div>
+<div class="zh">
+<p>我是谢史峰，巴黎西岱大学博士生，由 <a href="https://helios2.mi.parisdescartes.fr/~themisp/">Themis Palpanas</a> 教授和华东师范大学<a href="https://faculty.ecnu.edu.cn/_s37/yb2/main.psp">杨彬</a>教授共同指导。我曾就读于<a href="https://www.telecom-paris.fr/">巴黎高等电信学校</a>和<a href="https://www.ip-paris.fr/en">Institut Polytechnique de Paris</a>。</p>
+<p>我研究时间序列基础模型在分类、预测和决策中的应用。目前正在构建 <a href="https://tsc-fm.dmirlab.com/">TSC-FM</a>，用于评估时间序列基础模型的分类能力。</p>
+<p>我将于 2027 年 2 月加入 NVIDIA 的 Kumo 团队，<strong>2027 年 9 月</strong>可开始下一段实习，希望进入量化金融领域或前沿 AI 实验室。</p>
+<p>也可以通过 <a href="mailto:xie666@dotmail.com">xie666@dotmail.com</a> 联系我。我的备用邮箱是 <a href="mailto:xidianxieshifeng@gmail.com">xidianxieshifeng@gmail.com</a>，<strong>2027 年起将改用这个 Gmail 地址作为主邮箱</strong>。</p>
+</div>
+</section>
+<section id="news"><h2 data-i18n="newsHeading">News</h2><div class="news-container"><ul class="news-list">
+<li><span class="en">Three papers accepted at <strong>ICLR 2027</strong> — Tabby-Pretrain, TSFMAudit and Instance-Adaptive Prompts.</span><span class="zh">Tabby-Pretrain、TSFMAudit 和 Instance-Adaptive Prompts 三篇论文获 <strong>ICLR 2027</strong> 录用。</span></li>
+<li><span class="en">Our survey of post-training in time series foundation models was accepted by <strong>TMLR 2026</strong>.</span><span class="zh">时间序列基础模型后训练综述获 <strong>TMLR 2026</strong> 录用。</span></li>
+<li><span class="en">Mantis was accepted at <strong>ICML 2026</strong> and CauKer at <strong>ICLR 2026</strong>.</span><span class="zh">Mantis 获 <strong>ICML 2026</strong> 录用，CauKer 获 <strong>ICLR 2026</strong> 录用。</span></li>
+</ul></div></section>
+<section id="publications"><div class="publications-header"><h2 data-i18n="publicationsHeading">Publications &amp; Preprints</h2></div>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/tabby.png" alt="Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models"></button>
+<div class="pub-content">
+<div class="pub-title">Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Bin Yang, Jianfeng Zhang, Lujia Pan, Keli Zhang, and Malik Tiomoko<br><span class="pub-venue">ICLR 2027 (first author)</span></div>
+<div class="pub-links"><a href="https://arxiv.org/abs/2609.13956">Earlier report</a><button data-cite>BibTeX</button><template>@inproceedings{xie2027tabbypretrain,
+  title = {Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models},
+  author = {Shifeng Xie and Bahaeddine Abdessalem and Zehao Xiao and Youssef Attia El Hili and Ambroise Odonnat and Zhiwei Dong and Lei Zan and Themis Palpanas and Bin Yang and Jianfeng Zhang and Lujia Pan and Keli Zhang and Malik Tiomoko},
+  booktitle = {ICLR 2027},
+  year = {2027}
+}</template></div>
+</div></article>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/audit.png" alt="TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models"></button>
+<div class="pub-content">
+<div class="pub-title">TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models</div>
+<div class="pub-meta">Hongkai Li, <strong class="highlight-name">Shifeng Xie</strong>, Lefei Shen, Zhuo Li, Mouxiang Chen, Xiaobin Zhang, Han Fu, Jianling Sun, Xiaoxue Ren, and Chenghao Liu<br><span class="pub-venue">ICLR 2027 (co-first author)</span></div>
+<div class="pub-links"><a href="https://arxiv.org/abs/2605.26161">arXiv</a><a href="https://github.com/kkevin117/TSFMAudit">Code</a><button data-cite>BibTeX</button><template>@inproceedings{li2027tsfmaudit,
+  title = {TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models},
+  author = {Hongkai Li and Shifeng Xie and Lefei Shen and Zhuo Li and Mouxiang Chen and Xiaobin Zhang and Han Fu and Jianling Sun and Xiaoxue Ren and Chenghao Liu},
+  booktitle = {ICLR 2027},
+  year = {2027},
+  url = {https://arxiv.org/abs/2605.26161}
+}</template></div>
+</div></article>
+<article class="publication-item no-image" id="instance-adaptive-prompts">
+
+<div class="pub-content">
+<div class="pub-title">Instance-Adaptive Prompts as Context for Time-Series Foundation Models</div>
+<div class="pub-meta">Zehao Xiao, <strong class="highlight-name">Shifeng Xie</strong>, Lei Zan, Jianfeng Zhang, Lujia Pan, Ievgen Redko, Malik Tiomoko, and Keli Zhang<br><span class="pub-venue">ICLR 2027</span></div>
+<div class="pub-links"><button data-cite>BibTeX</button><template>@inproceedings{xiao2027instanceadaptive,
+  title = {Instance-Adaptive Prompts as Context for Time-Series Foundation Models},
+  author = {Zehao Xiao and Shifeng Xie and Lei Zan and Jianfeng Zhang and Lujia Pan and Ievgen Redko and Malik Tiomoko and Keli Zhang},
+  booktitle = {ICLR 2027},
+  year = {2027}
+}</template></div>
+</div></article>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/cauker.png" alt="CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data"></button>
+<div class="pub-content">
+<div class="pub-title">CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Vasilii Feofanov, Jianfeng Zhang, Themis Palpanas, and Ievgen Redko<br><span class="pub-venue">ICLR 2026</span></div>
+<div class="pub-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/702b67152ec4435795f681865b67999c-Abstract-Conference.html">Paper</a><a href="https://github.com/ShifengXIE/CauKer">Code</a><button data-cite>BibTeX</button><template>@inproceedings{xie2026cauker,
+  title = {CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data},
+  author = {Shifeng Xie and Vasilii Feofanov and Jianfeng Zhang and Themis Palpanas and Ievgen Redko},
+  booktitle = {ICLR 2026},
+  year = {2026},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/702b67152ec4435795f681865b67999c-Abstract-Conference.html}
+}</template></div>
+</div></article>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/mantis.png" alt="Mantis: Lightweight Foundation Model for Time Series Classification"></button>
+<div class="pub-content">
+<div class="pub-title">Mantis: Lightweight Foundation Model for Time Series Classification</div>
+<div class="pub-meta">Vasilii Feofanov, Songkang Wen, <strong class="highlight-name">Shifeng Xie</strong>, Simon Roschmann, Marius Alonso, Hongbo Guo, Romain Ilbert, Malik Tiomoko, Quentin Bouniot, Zeynep Akata, Lujia Pan, Jianfeng Zhang, Ievgen Redko<br><span class="pub-venue">ICML 2026</span></div>
+<div class="pub-links"><a href="https://openreview.net/forum?id=gbJMAjXLZ4">Paper</a><a href="https://github.com/vfeofanov/mantis">Code</a><button data-cite>BibTeX</button><template>@inproceedings{feofanov2026mantis,
+  title = {Mantis: Lightweight Foundation Model for Time Series Classification},
+  author = {Vasilii Feofanov and Songkang Wen and Shifeng Xie and Simon Roschmann and Marius Alonso and Hongbo Guo and Romain Ilbert and Malik Tiomoko and Quentin Bouniot and Zeynep Akata and Lujia Pan and Jianfeng Zhang and Ievgen Redko},
+  booktitle = {ICML 2026},
+  year = {2026},
+  url = {https://openreview.net/forum?id=gbJMAjXLZ4}
+}</template></div>
+</div></article>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/survey.png" alt="A Survey of Post-Training in Time Series Foundation Models"></button>
+<div class="pub-content">
+<div class="pub-title">A Survey of Post-Training in Time Series Foundation Models</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Ambroise Odonnat, Zehao Xiao, Lei Zan, Malik Tiomoko, Lujia Pan, Themis Palpanas, Boris N. Oreshkin, Chenghao Liu, Keli Zhang<br><span class="pub-venue">TMLR 2026 (first author)</span></div>
+<div class="pub-links"><a href="https://arxiv.org/abs/2607.20002">Paper</a><button data-cite>BibTeX</button><template>@article{xie2026a,
+  title = {A Survey of Post-Training in Time Series Foundation Models},
+  author = {Shifeng Xie and Ambroise Odonnat and Zehao Xiao and Lei Zan and Malik Tiomoko and Lujia Pan and Themis Palpanas and Boris N. Oreshkin and Chenghao Liu and Keli Zhang},
+  journal = {TMLR 2026},
+  year = {2026},
+  url = {https://arxiv.org/abs/2607.20002}
+}</template></div>
+</div></article>
+<article class="publication-item">
+<button class="pub-thumbnail"><img loading="lazy" src="images/zero.png" alt="Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference"></button>
+<div class="pub-content">
+<div class="pub-title">Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference</div>
+<div class="pub-meta">Juntao Fang, <strong class="highlight-name">Shifeng Xie</strong>, Shengbin Nie, Yuhui Ling, Yuming Liu, Zijian Li, Keli Zhang, Lujia Pan, Themis Palpanas, Ruichu Cai<br><span class="pub-venue">arXiv 2026 (co-first author)</span></div>
+<div class="pub-links"><a href="https://arxiv.org/abs/2602.00620">arXiv</a><button data-cite>BibTeX</button><template>@article{fang2026rethinking,
+  title = {Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference},
+  author = {Juntao Fang and Shifeng Xie and Shengbin Nie and Yuhui Ling and Yuming Liu and Zijian Li and Keli Zhang and Lujia Pan and Themis Palpanas and Ruichu Cai},
+  journal = {arXiv preprint arXiv:2602.00620},
+  year = {2026},
+  url = {https://arxiv.org/abs/2602.00620}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">Time Series Foundation Models Improve LLM Decisions: A Case Study in Stock Trading</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong> and Ziwei Li (equal contribution) et al.<br><span class="pub-venue">ICLR 2026 Workshop on Time Series in the Age of Large Models (co-first author)</span></div>
+<div class="pub-links"><a href="https://openreview.net/pdf/1067feb239abddfed7aabb429854520151a2fe0f.pdf">Paper</a><button data-cite>BibTeX</button><template>@inproceedings{xie2026time,
+  title = {Time Series Foundation Models Improve LLM Decisions: A Case Study in Stock Trading},
+  author = {Shifeng Xie and Ziwei Li and others},
+  booktitle = {ICLR 2026 Workshop on Time Series in the Age of Large Models},
+  year = {2026},
+  url = {https://openreview.net/pdf/1067feb239abddfed7aabb429854520151a2fe0f.pdf}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">The Initialization Determines Whether In-Context Learning Is Gradient Descent</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Rui Yuan, Simone Rossi, and Thomas Hannagan<br><span class="pub-venue">TMLR 2025</span></div>
+<div class="pub-links"><a href="https://openreview.net/forum?id=fvqSKLDtJi">Paper</a><button data-cite>BibTeX</button><template>@article{xie2025the,
+  title = {The Initialization Determines Whether In-Context Learning Is Gradient Descent},
+  author = {Shifeng Xie and Rui Yuan and Simone Rossi and Thomas Hannagan},
+  journal = {TMLR 2025},
+  year = {2025},
+  url = {https://openreview.net/forum?id=fvqSKLDtJi}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">Subgraph Gaussian Embedding Contrast for Self-Supervised Graph Representation Learning</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Aref Einizade, and Jhony H. Giraldo<br><span class="pub-venue">ECML-PKDD 2025</span></div>
+<div class="pub-links"><a href="https://doi.org/10.1007/978-3-032-06106-5_25">Paper</a><a href="https://github.com/ShifengXIE/SubGEC">Code</a><button data-cite>BibTeX</button><template>@inproceedings{xie2025subgraph,
+  title = {Subgraph Gaussian Embedding Contrast for Self-Supervised Graph Representation Learning},
+  author = {Shifeng Xie and Aref Einizade and Jhony H. Giraldo},
+  booktitle = {ECML-PKDD 2025},
+  year = {2025},
+  url = {https://doi.org/10.1007/978-3-032-06106-5_25}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">Variational Graph Contrastive Learning</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong> and Jhony H. Giraldo<br><span class="pub-venue">NeurIPS 2024 Workshop on Self-Supervised Learning</span></div>
+<div class="pub-links"><a href="https://openreview.net/forum?id=vo99uctEaA">Paper</a><button data-cite>BibTeX</button><template>@inproceedings{xie2024variational,
+  title = {Variational Graph Contrastive Learning},
+  author = {Shifeng Xie and Jhony H. Giraldo},
+  booktitle = {NeurIPS 2024 Workshop on Self-Supervised Learning},
+  year = {2024},
+  url = {https://openreview.net/forum?id=vo99uctEaA}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">FTUnet: Feature Transferred U-Net for Single HDR Image Reconstruction</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Yi Liu, and Wenjing Shuai<br><span class="pub-venue">ACM Multimedia Asia 2023 (oral)</span></div>
+<div class="pub-links"><a href="https://doi.org/10.1145/3595916.3626431">Paper</a><button data-cite>BibTeX</button><template>@inproceedings{xie2023ftunet,
+  title = {FTUnet: Feature Transferred U-Net for Single HDR Image Reconstruction},
+  author = {Shifeng Xie and Yi Liu and Wenjing Shuai},
+  booktitle = {ACM Multimedia Asia 2023},
+  year = {2023},
+  url = {https://doi.org/10.1145/3595916.3626431}
+}</template></div>
+</div></article>
+<article class="publication-item no-image">
+
+<div class="pub-content">
+<div class="pub-title">Feasibility Study of Intelligent Healthcare Based on Digital Twin and Data Mining</div>
+<div class="pub-meta"><strong class="highlight-name">Shifeng Xie</strong>, Shuang Zhu, and J. Dai<br><span class="pub-venue">CISAI 2021</span></div>
+<div class="pub-links"><a href="https://ieeexplore.ieee.org/document/9719314">Paper</a><button data-cite>BibTeX</button><template>@inproceedings{xie2021feasibility,
+  title = {Feasibility Study of Intelligent Healthcare Based on Digital Twin and Data Mining},
+  author = {Shifeng Xie and Shuang Zhu and J. Dai},
+  booktitle = {CISAI 2021},
+  year = {2021},
+  url = {https://ieeexplore.ieee.org/document/9719314}
+}</template></div>
+</div></article>
+</section>
+<section id="experience"><h2 data-i18n="experienceHeading">Research Experience</h2><ul>
+<li><span class="en"><strong>Huawei Paris Noah's Ark Lab</strong> (2025) — time series foundation models.</span><span class="zh">华为巴黎诺亚方舟实验室（2025）｜时间序列基础模型</span></li>
+<li><span class="en"><strong>Stellantis</strong> (2024–2025) — in-context learning and mixture of experts.</span><span class="zh">Stellantis（2024–2025）｜上下文学习与混合专家模型</span></li>
+<li><span class="en"><strong>Télécom Paris</strong> (2023–2024) — graph representation learning.</span><span class="zh">巴黎高等电信学校（2023–2024）｜图表示学习</span></li>
+</ul></section>
+<section id="awards"><h2 data-i18n="awardsHeading">Selected Honors</h2><ul>
+<li><span class="en"><strong>Best Time Series Paper</strong>, ICML 2025 Workshop on Foundation Models for Structured Data (2025).</span><span class="zh">ICML 2025 结构化数据基础模型研讨会最佳时间序列论文奖</span></li>
+<li><span class="en"><strong>Champion</strong>, Huawei France Tech Arena “Light Chaser” Competition — team rank 1/27 (2025).</span><span class="zh">华为法国 Tech Arena “Light Chaser” 团队冠军（27 支队伍，2025）</span></li>
+<li><span class="en"><strong>National Scholarship</strong>, China (2021).</span><span class="zh">国家奖学金（2021）</span></li>
+<li><span class="en"><strong>Honorable Mention</strong>, International College Students Mathematical Contest in Modeling (2021).</span><span class="zh">美国大学生数学建模竞赛荣誉提名奖（2021）</span></li>
+<li><span class="en"><strong>National Second Prize</strong>, Chinese Student Academic Physics Competition (2021).</span><span class="zh">全国大学生物理学术竞赛二等奖（2021）</span></li>
+</ul></section></main>
+<footer><p data-i18n="footerUpdated">Last updated: December 2026.</p><p>Template adapted from <a href="https://chy181.github.io/">Hanyin Cheng</a> and <a href="https://cs.stanford.edu/~yuhuiz/">Yuhui Zhang</a>.</p></footer>
+<dialog aria-label="Figure"><img alt=""></dialog>
+<script src="scripts.js?v=20261221"></script>
+</body></html>

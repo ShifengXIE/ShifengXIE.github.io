@@ -759,3 +759,12 @@ dialog::backdrop { background:rgba(0,0,0,.8); }
 dialog img { display:block; max-width:90vw; max-height:86vh; }
 :lang(zh-CN) body { line-height:1.85; }
 @media(max-width:768px){.vertical-nav .nav-label{font-size:.54rem} body{padding-bottom:6rem}}
+
+[data-theme="dark"] .pub-links :is(a, button) {
+  color: #e0edff;
+  background: #25446e;
+}
+[data-theme="dark"] .pub-links :is(a, button):is(:hover, :focus-visible) {
+  color: #10233d;
+  background: #c6ddff;
+}

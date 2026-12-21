@@ -21,7 +21,7 @@ I am currently building [TSC-FM](https://tsc-fm.dmirlab.com/), a benchmark for t
 - [Instance-Adaptive Prompts as Context for Time-Series Foundation Models](/publications/#instance-adaptive-prompts) — ICLR 2027.
 - [CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](https://proceedings.iclr.cc/paper_files/paper/2026/hash/702b67152ec4435795f681865b67999c-Abstract-Conference.html) — ICLR 2026.
 - [Mantis: Lightweight Foundation Model for Time Series Classification](https://openreview.net/forum?id=gbJMAjXLZ4) — ICML 2026.
-- [Post-Training in Time Series Foundation Models: A Unifying Framework](https://arxiv.org/abs/2607.20002) — first-author preprint, 2026.
+- [Post-Training in Time Series Foundation Models: A Unifying Framework](https://arxiv.org/abs/2607.20002) — TMLR 2026 (first author).
 - [Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference](https://arxiv.org/abs/2602.00620) — equal-contribution first-author preprint, 2026.
 
 [Full publication list](/publications/)

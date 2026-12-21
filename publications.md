@@ -28,6 +28,10 @@ title: Publications
 
   Vasilii Feofanov, Songkang Wen, **Shifeng Xie**, et al. ICML 2026. [Paper](https://openreview.net/forum?id=gbJMAjXLZ4)
 
+- **Post-Training in Time Series Foundation Models: A Unifying Framework.**
+
+  **Shifeng Xie** et al. TMLR 2026 (first author). [Paper](https://arxiv.org/abs/2607.20002)
+
 - **The Initialization Determines Whether In-Context Learning Is Gradient Descent.**
 
   **Shifeng Xie**, Rui Yuan, Simone Rossi, and Thomas Hannagan. TMLR 2025. [Paper](https://openreview.net/forum?id=fvqSKLDtJi)
@@ -45,10 +49,6 @@ title: Publications
   **Shifeng Xie**, Shuang Zhu, and J. Dai. CISAI 2021. [Paper](https://ieeexplore.ieee.org/document/9719314)
 
 ### First-author preprints and workshop papers
-
-- **Post-Training in Time Series Foundation Models: A Unifying Framework.**
-
-  **Shifeng Xie** et al. Preprint, arXiv 2026. [Preprint](https://arxiv.org/abs/2607.20002)
 
 - **Rethinking Zero-Shot Time Series Classification: From Task-specific Classifiers to In-Context Inference.**
 
